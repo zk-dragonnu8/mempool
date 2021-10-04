@@ -39,7 +39,7 @@ def main():
     invoice = stub.AddInvoice(ln.Invoice(memo="Donation for Johoe's Mempool"))
     print("Content-Type: application/json; charset=UTF-8")
     print("")
-    print('{"r_hash":"%s","payment_request":"%s","add_index":%d}' % (binascii.hexlify(invoice.r_hash),invoice.payment_request,invoice.add_index))
+    print('{"r_hash":"%s","payment_request":"%s","add_index":%d}' % (str(binascii.hexlify(invoice.r_hash),"ascii"),invoice.payment_request,invoice.add_index))
 
 
 debug = False
